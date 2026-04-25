@@ -1,0 +1,3 @@
+[2026-04-20 17:50] Category: General | Task: Email work | Priority: medium | Deadline: not specified
+[2026-04-21 14:40] Category: General | Task: Complete the client proposal | Priority: high | Deadline: not specified
+[2026-04-23 12:32] Category: General | Task: Explain project details | Priority: medium | Deadline: TBD
